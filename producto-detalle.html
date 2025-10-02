@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mochila Artesanal - Tienda Reddic</title>
+    <meta name="description" content="Detalles de la Mochila Artesanal, un producto con causa.">
+    
+    <!-- Favicon (espacio para el ícono de la web) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Header (reutilizado) -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="brand" rel="home" aria-label="Fundación Acción Interna - Inicio">
+                    <img src="img/logo.png" alt="Logo de la Fundación" class="logo-mark">
+                    <div class="brand-text">
+                        <div class="brand-sub">Fundación RED DE DESARROLLO</div>
+                        <div class="brand-name">DIGITAL COLOMBIA</div>
+                    </div>
+                </a>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html#proposito" class="nav-link">Sobre nosotros</a></li>
+                        <li class="nav-item"><a href="index.html#proposito" class="nav-link">Nuestro propósito</a></li>
+                        <li class="nav-item"><a href="tienda.html" class="nav-link" aria-current="page">Tienda Reddic</a></li>
+                        <li class="nav-item has-submenu">
+                            <a href="#" class="nav-link">Nuestras áreas <span class="caret"></span></a>
+                            <ul class="submenu">
+                                <li class="nav-item"><a href="#" class="nav-link">Talleres de aprendizaje</a></li>
+                                <li class="nav-item"><a href="index.html#equipo" class="nav-link">Equipo</a></li>
+                                <li class="nav-item"><a href="#" class="nav-link">Jurídico</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item donate"><a href="#" class="nav-link">Donaciones</a></li>
+                    </ul>
+                    <button class="burger" aria-label="Abrir menú" id="hamburger">
+                        <span class="burger-bar"></span>
+                        <span class="burger-bar"></span>
+                        <span class="burger-bar"></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menú Móvil (reutilizado) -->
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu" id="nav-menu">
+        <!-- ... contenido del menú móvil ... -->
+    </div>
+
+    <main id="main" class="site-main" role="main">
+        <div class="container">
+            <div class="page-section">
+                <div class="product-detail-layout">
+                    <!-- Columna de Imágenes -->
+                    <div class="product-gallery">
+                        <div class="main-image">
+                            <img src="https://via.placeholder.com/600x600.png?text=Producto+1" alt="Mochila Artesanal - Vista principal">
+                        </div>
+                        <div class="thumbnail-images">
+                            <img src="https://via.placeholder.com/150x150.png?text=Thumb+1" alt="Vista 1" class="thumbnail active">
+                            <img src="https://via.placeholder.com/150x150.png?text=Thumb+2" alt="Vista 2" class="thumbnail">
+                            <img src="https://via.placeholder.com/150x150.png?text=Thumb+3" alt="Vista 3" class="thumbnail">
+                        </div>
+                    </div>
+
+                    <!-- Columna de Información -->
+                    <div class="product-details">
+                        <div class="product-main-info">
+                            <h1 class="product-detail-title">Mochila Artesanal</h1>
+                            <p class="product-detail-price">$75.000</p>
+                            <p class="product-short-description">
+                                Una mochila única tejida a mano por artesanos talentosos. Perfecta para el día a día, combinando estilo y tradición.
+                            </p>
+                        </div>
+
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <label for="quantity">Cantidad:</label>
+                                <input type="number" id="quantity" name="quantity" value="1" min="1">
+                            </div>
+                            <a href="#" class="btn btn-primary product-btn"><span>Añadir al carrito</span></a>
+                        </div>
+
+                        <div class="product-long-description">
+                            <h3>Descripción del Producto</h3>
+                            <p>Cada mochila es una obra de arte, elaborada con hilos de alta calidad y técnicas ancestrales. Al comprar este producto, no solo adquieres un accesorio de moda, sino que también apoyas directamente a las comunidades de artesanos, fomentando su desarrollo económico y la preservación de su cultura.</p>
+                            <ul>
+                                <li>Material: Hilo de algodón 100%</li>
+                                <li>Dimensiones: 30cm x 25cm x 15cm</li>
+                                <li>Hecho en Colombia</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Productos Relacionados -->
+                <section class="related-products">
+                    <h2>También te podría interesar</h2>
+                    <div class="product-grid">
+                        <!-- Producto de ejemplo 2 -->
+                        <div class="product-card">
+                            <a href="producto-detalle.html" class="product-card-link">
+                                <div class="product-image-container">
+                                    <img src="https://via.placeholder.com/400x400.png?text=Producto+2" alt="Juego de Cerámica" class="product-image">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Juego de Cerámica</h3>
+                                    <p class="product-price">$45.000</p>
+                                </div>
+                            </a>
+                            <div class="product-card-actions">
+                                <a href="#" class="btn btn-primary product-btn"><span>Añadir al carrito</span></a>
+                            </div>
+                        </div>
+                        <!-- Producto de ejemplo 3 -->
+                        <div class="product-card">
+                            <a href="producto-detalle.html" class="product-card-link">
+                                <div class="product-image-container">
+                                    <img src="https://via.placeholder.com/400x400.png?text=Producto+3" alt="Agenda de Cuero" class="product-image">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Agenda de Cuero</h3>
+                                    <p class="product-price">$50.000</p>
+                                </div>
+                            </a>
+                            <div class="product-card-actions">
+                                <a href="#" class="btn btn-primary product-btn"><span>Añadir al carrito</span></a>
+                            </div>
+                        </div>
+                        <!-- Producto de ejemplo 4 -->
+                        <div class="product-card">
+                            <a href="producto-detalle.html" class="product-card-link">
+                                <div class="product-image-container">
+                                    <img src="https://via.placeholder.com/400x400.png?text=Producto+4" alt="Camiseta Estampada" class="product-image">
+                                </div>
+                                <div class="product-info">
+                                    <h3 class="product-title">Camiseta Estampada</h3>
+                                    <p class="product-price">$35.000</p>
+                                </div>
+                            </a>
+                            <div class="product-card-actions">
+                                <a href="#" class="btn btn-primary product-btn"><span>Añadir al carrito</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Transforma Vidas con Tu Donación</h2>
+                <p class="cta-text">Tu apoyo es fundamental para seguir creando segundas oportunidades. Cada contribución, sin importar el tamaño, nos ayuda a fortalecer nuestros programas y a cambiar el futuro de muchas personas.</p>
+                <a href="#" class="btn btn-primary cta-btn">Donar Ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (reutilizado) -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- ... El contenido del footer es idéntico al de index.html ... -->
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
